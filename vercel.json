@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "deepos-ashy.vercel.app" }],
+      "destination": "https://deepos.app/:path*",
+      "permanent": true
+    }
+  ]
+}

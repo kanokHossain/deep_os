@@ -12,7 +12,7 @@ export default defineConfig(({ mode }) => ({
       : [
           VitePWA({
             registerType: "autoUpdate",
-            includeAssets: ["favicon.svg", "apple-touch-icon.png"],
+            includeAssets: ["favicon.svg", "favicon.ico", "favicon-48.png", "favicon-96.png", "apple-touch-icon.png"],
             manifest: {
               name: "DeepOS",
               short_name: "DeepOS",

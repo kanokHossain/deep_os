@@ -125,7 +125,7 @@ export default function App() {
       privacy: "Privacy Policy · DeepOS",
       terms: "Terms of Use · DeepOS",
     };
-    document.title = active ? `${formatClock(elapsedMs(active, now))} · ${active.task}` : titles[view] ?? "DeepOS: Free Focus Timer with a Brain Dump";
+    document.title = active ? `${formatClock(elapsedMs(active, now))} · ${active.task}` : titles[view] ?? "DeepOS: Free Focus Timer with Brain Dump & Pomodoro";
   }, [active, now, view]);
 
   useEffect(() => {
