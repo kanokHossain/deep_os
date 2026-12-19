@@ -65,3 +65,11 @@ npm run build
 - Every push to `main` deploys to production on Vercel automatically. Check the deployment is READY after pushing.
 - One change per commit, with a message that says what changed for the user.
 - Don't buy domains, change Vercel or GitHub settings, or publish releases without the owner's explicit yes.
+
+## Workspace and access
+
+This repo is one of the owner's projects, kept in `C:\Users\HP\work\deep_os`. The workspace map, `../AGENTS.md` (local only, not in this repo), lists every project, Vercel ID and domain.
+
+- **Database:** none. DeepOS stores everything in the browser; there is no Supabase project and no `.env`.
+- **Git:** work on `main` and push when a change is done (the owner's standing instruction). Pushing deploys to production, so check the build first.
+- **Instructions:** this file is the source. `CLAUDE.md` only imports it, so don't put separate rules there.
